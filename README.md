@@ -163,8 +163,8 @@ Instant, actionable feedback on your code — catches bugs, smells and security 
 <!-- RECENT:START -->
 | Repository | About | Language | Last push |
 |---|---|---|---|
-| [**sentinel-ai**](https://github.com/Ritik0712-ai/sentinel-ai) | AI-native agentic security operations platform | TypeScript | today |
-| [**suraksha_setu**](https://github.com/Ritik0712-ai/suraksha_setu) | — | JavaScript | 11 days ago |
+| [**sentinel-ai**](https://github.com/Ritik0712-ai/sentinel-ai) | AI-native agentic security operations platform | TypeScript | yesterday |
+| [**suraksha_setu**](https://github.com/Ritik0712-ai/suraksha_setu) | — | JavaScript | 12 days ago |
 | [**Bachat**](https://github.com/Ritik0712-ai/Bachat) | — | TypeScript | Nov 2026 |
 | [**zelosify-contract-hiring**](https://github.com/Ritik0712-ai/zelosify-contract-hiring) | Multi-tenant contract hiring assessment with Gemini tool calling, secure uploads, tests, and documented performance limitations. | JavaScript | Oct 2026 |
 | [**Safar**](https://github.com/Ritik0712-ai/Safar) | Safar is an India-focused cab booking web app built with Next.js, Firebase, Leaflet, Geoapify, and Razorpay, featuring passenger and driver dashboards, live ride tracking, sandbox payments, receipts, and an admin workspace. | TypeScript | Oct 2026 |
