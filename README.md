@@ -163,11 +163,11 @@ Instant, actionable feedback on your code — catches bugs, smells and security 
 <!-- RECENT:START -->
 | Repository | About | Language | Last push |
 |---|---|---|---|
+| [**storeit**](https://github.com/Ritik0712-ai/storeit) | — | Java | today |
 | [**Voxora**](https://github.com/Ritik0712-ai/Voxora) | — | JavaScript | today |
 | [**sentinel-ai**](https://github.com/Ritik0712-ai/sentinel-ai) | AI-native agentic security operations platform | TypeScript | today |
 | [**SecondBrain**](https://github.com/Ritik0712-ai/SecondBrain) | — | — | today |
 | [**suraksha_setu**](https://github.com/Ritik0712-ai/suraksha_setu) | — | JavaScript | 13 days ago |
-| [**Bachat**](https://github.com/Ritik0712-ai/Bachat) | — | TypeScript | Nov 2026 |
 <!-- RECENT:END -->
 
 <sub>Stats, calendar and this list are regenerated every 6 hours from the GitHub API by <a href=".github/workflows/profile.yml">a workflow in this repo</a>.</sub>
