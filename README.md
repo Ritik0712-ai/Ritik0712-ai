@@ -163,10 +163,10 @@ Instant, actionable feedback on your code — catches bugs, smells and security 
 <!-- RECENT:START -->
 | Repository | About | Language | Last push |
 |---|---|---|---|
+| [**SecondBrain**](https://github.com/Ritik0712-ai/SecondBrain) | — | TypeScript | today |
 | [**sentinel-ai**](https://github.com/Ritik0712-ai/sentinel-ai) | AI-native agentic security operations platform | TypeScript | today |
 | [**storeit**](https://github.com/Ritik0712-ai/storeit) | — | Java | yesterday |
 | [**Voxora**](https://github.com/Ritik0712-ai/Voxora) | — | JavaScript | yesterday |
-| [**SecondBrain**](https://github.com/Ritik0712-ai/SecondBrain) | — | — | yesterday |
 | [**suraksha_setu**](https://github.com/Ritik0712-ai/suraksha_setu) | — | JavaScript | 14 days ago |
 <!-- RECENT:END -->
 
