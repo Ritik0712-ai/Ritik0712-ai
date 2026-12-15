@@ -163,11 +163,11 @@ Instant, actionable feedback on your code — catches bugs, smells and security 
 <!-- RECENT:START -->
 | Repository | About | Language | Last push |
 |---|---|---|---|
-| [**storeit**](https://github.com/Ritik0712-ai/storeit) | — | Java | today |
-| [**Voxora**](https://github.com/Ritik0712-ai/Voxora) | — | JavaScript | today |
-| [**sentinel-ai**](https://github.com/Ritik0712-ai/sentinel-ai) | AI-native agentic security operations platform | TypeScript | today |
-| [**SecondBrain**](https://github.com/Ritik0712-ai/SecondBrain) | — | TypeScript | 4 days ago |
-| [**suraksha_setu**](https://github.com/Ritik0712-ai/suraksha_setu) | — | JavaScript | 18 days ago |
+| [**storeit**](https://github.com/Ritik0712-ai/storeit) | — | Java | yesterday |
+| [**Voxora**](https://github.com/Ritik0712-ai/Voxora) | — | JavaScript | yesterday |
+| [**sentinel-ai**](https://github.com/Ritik0712-ai/sentinel-ai) | AI-native agentic security operations platform | TypeScript | yesterday |
+| [**SecondBrain**](https://github.com/Ritik0712-ai/SecondBrain) | — | TypeScript | 5 days ago |
+| [**suraksha_setu**](https://github.com/Ritik0712-ai/suraksha_setu) | — | JavaScript | 19 days ago |
 <!-- RECENT:END -->
 
 <sub>Stats, calendar and this list are regenerated every 6 hours from the GitHub API by <a href=".github/workflows/profile.yml">a workflow in this repo</a>.</sub>
