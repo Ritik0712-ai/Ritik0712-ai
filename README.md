@@ -167,7 +167,7 @@ Instant, actionable feedback on your code — catches bugs, smells and security 
 | [**Voxora**](https://github.com/Ritik0712-ai/Voxora) | — | JavaScript | 2 days ago |
 | [**sentinel-ai**](https://github.com/Ritik0712-ai/sentinel-ai) | AI-native agentic security operations platform | TypeScript | 2 days ago |
 | [**SecondBrain**](https://github.com/Ritik0712-ai/SecondBrain) | — | TypeScript | 6 days ago |
-| [**suraksha_setu**](https://github.com/Ritik0712-ai/suraksha_setu) | — | JavaScript | 20 days ago |
+| [**suraksha_setu**](https://github.com/Ritik0712-ai/suraksha_setu) | — | JavaScript | 21 days ago |
 <!-- RECENT:END -->
 
 <sub>Stats, calendar and this list are regenerated every 6 hours from the GitHub API by <a href=".github/workflows/profile.yml">a workflow in this repo</a>.</sub>
