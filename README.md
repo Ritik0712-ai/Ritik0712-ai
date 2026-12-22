@@ -165,8 +165,8 @@ Instant, actionable feedback on your code — catches bugs, smells and security 
 |---|---|---|---|
 | [**portfolio-26**](https://github.com/Ritik0712-ai/portfolio-26) | — | TypeScript | yesterday |
 | [**sentinel-ai**](https://github.com/Ritik0712-ai/sentinel-ai) | AI-native agentic security operations platform | TypeScript | yesterday |
-| [**storeit**](https://github.com/Ritik0712-ai/storeit) | — | Java | 8 days ago |
-| [**Voxora**](https://github.com/Ritik0712-ai/Voxora) | — | JavaScript | 8 days ago |
+| [**storeit**](https://github.com/Ritik0712-ai/storeit) | — | Java | 9 days ago |
+| [**Voxora**](https://github.com/Ritik0712-ai/Voxora) | — | JavaScript | 9 days ago |
 | [**SecondBrain**](https://github.com/Ritik0712-ai/SecondBrain) | — | TypeScript | 12 days ago |
 <!-- RECENT:END -->
 
