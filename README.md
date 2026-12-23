@@ -167,7 +167,7 @@ Instant, actionable feedback on your code — catches bugs, smells and security 
 | [**sentinel-ai**](https://github.com/Ritik0712-ai/sentinel-ai) | AI-native agentic security operations platform | TypeScript | yesterday |
 | [**storeit**](https://github.com/Ritik0712-ai/storeit) | — | Java | 9 days ago |
 | [**Voxora**](https://github.com/Ritik0712-ai/Voxora) | — | JavaScript | 9 days ago |
-| [**SecondBrain**](https://github.com/Ritik0712-ai/SecondBrain) | — | TypeScript | 12 days ago |
+| [**SecondBrain**](https://github.com/Ritik0712-ai/SecondBrain) | — | TypeScript | 13 days ago |
 <!-- RECENT:END -->
 
 <sub>Stats, calendar and this list are regenerated every 6 hours from the GitHub API by <a href=".github/workflows/profile.yml">a workflow in this repo</a>.</sub>
