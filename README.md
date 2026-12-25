@@ -167,7 +167,7 @@ Instant, actionable feedback on your code — catches bugs, smells and security 
 | [**portfolio-26**](https://github.com/Ritik0712-ai/portfolio-26) | — | TypeScript | 3 days ago |
 | [**storeit**](https://github.com/Ritik0712-ai/storeit) | — | Java | 11 days ago |
 | [**Voxora**](https://github.com/Ritik0712-ai/Voxora) | — | JavaScript | 11 days ago |
-| [**SecondBrain**](https://github.com/Ritik0712-ai/SecondBrain) | — | TypeScript | 14 days ago |
+| [**SecondBrain**](https://github.com/Ritik0712-ai/SecondBrain) | — | TypeScript | 15 days ago |
 <!-- RECENT:END -->
 
 <sub>Stats, calendar and this list are regenerated every 6 hours from the GitHub API by <a href=".github/workflows/profile.yml">a workflow in this repo</a>.</sub>
