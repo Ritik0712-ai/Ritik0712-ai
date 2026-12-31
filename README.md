@@ -164,8 +164,8 @@ Instant, actionable feedback on your code — catches bugs, smells and security 
 | Repository | About | Language | Last push |
 |---|---|---|---|
 | [**suraksha_setu**](https://github.com/Ritik0712-ai/suraksha_setu) | — | JavaScript | today |
-| [**sentinel-ai**](https://github.com/Ritik0712-ai/sentinel-ai) | AI-native agentic security operations platform | TypeScript | 6 days ago |
-| [**portfolio-26**](https://github.com/Ritik0712-ai/portfolio-26) | — | TypeScript | 9 days ago |
+| [**sentinel-ai**](https://github.com/Ritik0712-ai/sentinel-ai) | AI-native agentic security operations platform | TypeScript | 7 days ago |
+| [**portfolio-26**](https://github.com/Ritik0712-ai/portfolio-26) | — | TypeScript | 10 days ago |
 | [**storeit**](https://github.com/Ritik0712-ai/storeit) | — | Java | 17 days ago |
 | [**Voxora**](https://github.com/Ritik0712-ai/Voxora) | — | JavaScript | 17 days ago |
 <!-- RECENT:END -->
